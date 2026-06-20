@@ -850,6 +850,16 @@
             background: var(--color-fg);
         }
 
+        /* Product image hover swap */
+        .product-card:hover .product-img-back {
+            opacity: 1 !important;
+        }
+        .product-card:hover .product-img-front {
+            opacity: 0;
+        }
+        .product-img-front {
+            transition: opacity 0.5s ease;
+        }
         /* ===== RESPONSIVE ===== */
         @media (min-width: 768px) {
             :root {
@@ -1002,12 +1012,13 @@
             }
         }
     </style>
+<base target="_blank">
 </head>
 <body>
 
     <!-- Announcement Bar -->
     <div class="announcement-bar">
-        Free delivery on orders over ₦50,000
+        Free delivery on orders over ₦100,000
     </div>
 
     <!-- Header -->
@@ -1059,9 +1070,9 @@
     </div>
 
     <!-- Hero Banner -->
-    <section class="hero-banner" id="shop">
-        <img src="images/hero-banner.jpg" alt="NEGOtivity Streetwear" class="hero-banner__image">
-        <div class="hero-banner__overlay"></div>
+    <section class="hero-banner" id="shop" style="background: #0a0a0a;">
+        <img src="images/Negotivity3.PNG" alt="NEGOtivity Logo" class="hero-banner__image" style="object-fit: contain; padding: 40px; max-width: 700px; margin: 0 auto; left: 50%; transform: translateX(-50%); width: 90%;">
+        <div class="hero-banner__overlay" style="background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.5) 100%);"></div>
         <div class="hero-banner__content">
             <p class="hero-banner__label">The Uniform of the Unapologetic</p>
             <h1 class="hero-banner__title">NEGOtivity</h1>
@@ -1090,63 +1101,49 @@
             </div>
 
             <div class="product-grid">
-                <!-- Product 1 -->
+                <!-- Product 1: Statement Tee -->
                 <div class="product-card">
-                    <div class="product-card__media">
-                        <img src="images/product-tshirt-black.jpg" alt="NEGOtivity Logo T-Shirt Black">
+                    <div class="product-card__media" style="position: relative;">
+                        <img src="images/IMG_9780.JPG" alt="NEGOtivity Statement T-Shirt White - Back View" class="product-img-front">
+                        <img src="images/IMG_2291.JPG" alt="NEGOtivity Statement T-Shirt Black - Front View" class="product-img-back" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.5s ease;">
                         <div class="product-card__quick-add">
-                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Logo T-Shirt Black', 25000)">Add to Bag</button>
+                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Statement Tee', 50000)">Add to Bag</button>
                         </div>
                     </div>
                     <div class="product-card__info">
-                        <h3 class="product-card__title">Logo T-Shirt</h3>
-                        <p class="product-card__type">Black</p>
-                        <p class="product-card__price">₦25,000</p>
+                        <h3 class="product-card__title">Statement Tee</h3>
+                        <p class="product-card__type">White / Black — M-XXL</p>
+                        <p class="product-card__price">₦50,000</p>
                     </div>
                 </div>
 
-                <!-- Product 2 -->
+                <!-- Product 2: Essential Tank -->
                 <div class="product-card">
                     <div class="product-card__media">
-                        <img src="images/product-tshirt-white.jpg" alt="NEGOtivity Logo T-Shirt White">
+                        <img src="images/product-tank-black.jpg" alt="NEGOtivity Essential Tank Top">
                         <div class="product-card__quick-add">
-                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Logo T-Shirt White', 25000)">Add to Bag</button>
-                        </div>
-                    </div>
-                    <div class="product-card__info">
-                        <h3 class="product-card__title">Logo T-Shirt</h3>
-                        <p class="product-card__type">White</p>
-                        <p class="product-card__price">₦25,000</p>
-                    </div>
-                </div>
-
-                <!-- Product 3 -->
-                <div class="product-card">
-                    <div class="product-card__media">
-                        <img src="images/product-tank-black.jpg" alt="NEGOtivity Tank Top Black">
-                        <div class="product-card__quick-add">
-                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Tank Top Black', 18000)">Add to Bag</button>
+                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Essential Tank', 40000)">Add to Bag</button>
                         </div>
                     </div>
                     <div class="product-card__info">
                         <h3 class="product-card__title">Essential Tank</h3>
-                        <p class="product-card__type">Black</p>
-                        <p class="product-card__price">₦18,000</p>
+                        <p class="product-card__type">Black — M-XXL</p>
+                        <p class="product-card__price">₦40,000</p>
                     </div>
                 </div>
 
-                <!-- Product 4 -->
+                <!-- Product 3: Camo Face Cap -->
                 <div class="product-card">
                     <div class="product-card__media">
-                        <img src="images/product-tank-white.jpg" alt="NEGOtivity Tank Top White">
+                        <img src="images/product-cap-camo-green.jpg" alt="NEGOtivity Camo Face Cap">
                         <div class="product-card__quick-add">
-                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Tank Top White', 18000)">Add to Bag</button>
+                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Camo Face Cap', 40000)">Add to Bag</button>
                         </div>
                     </div>
                     <div class="product-card__info">
-                        <h3 class="product-card__title">Essential Tank</h3>
-                        <p class="product-card__type">White</p>
-                        <p class="product-card__price">₦18,000</p>
+                        <h3 class="product-card__title">Camo Face Cap</h3>
+                        <p class="product-card__type">Camo — One Size</p>
+                        <p class="product-card__price">₦40,000</p>
                     </div>
                 </div>
             </div>
@@ -1159,7 +1156,7 @@
         <div class="collection-banner__overlay"></div>
         <div class="collection-banner__content">
             <h2 class="collection-banner__title">Camo Face Caps</h2>
-            <a href="#" class="btn btn--outline-light">Shop Now</a>
+            <a href="#collections" class="btn btn--outline-light">Shop Now</a>
         </div>
     </section>
 
@@ -1171,63 +1168,18 @@
             </div>
 
             <div class="product-grid">
-                <!-- Cap 1 -->
+                <!-- Cap 1: Single Camo Variant -->
                 <div class="product-card">
                     <div class="product-card__media">
-                        <img src="images/product-cap-camo-green.jpg" alt="NEGOtivity Camo Face Cap Green">
+                        <img src="images/product-cap-camo-green.jpg" alt="NEGOtivity Camo Face Cap">
                         <div class="product-card__quick-add">
-                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Camo Face Cap Green', 15000)">Add to Bag</button>
+                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Camo Face Cap', 40000)">Add to Bag</button>
                         </div>
                     </div>
                     <div class="product-card__info">
                         <h3 class="product-card__title">Camo Face Cap</h3>
-                        <p class="product-card__type">Olive</p>
-                        <p class="product-card__price">₦15,000</p>
-                    </div>
-                </div>
-
-                <!-- Cap 2 -->
-                <div class="product-card">
-                    <div class="product-card__media">
-                        <img src="images/product-cap-camo-brown.jpg" alt="NEGOtivity Camo Face Cap Brown">
-                        <div class="product-card__quick-add">
-                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Camo Face Cap Brown', 15000)">Add to Bag</button>
-                        </div>
-                    </div>
-                    <div class="product-card__info">
-                        <h3 class="product-card__title">Camo Face Cap</h3>
-                        <p class="product-card__type">Desert</p>
-                        <p class="product-card__price">₦15,000</p>
-                    </div>
-                </div>
-
-                <!-- Cap 3 -->
-                <div class="product-card">
-                    <div class="product-card__media">
-                        <img src="images/product-cap-black.jpg" alt="NEGOtivity Seal Cap Black">
-                        <div class="product-card__quick-add">
-                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Seal Cap Black', 15000)">Add to Bag</button>
-                        </div>
-                    </div>
-                    <div class="product-card__info">
-                        <h3 class="product-card__title">Seal Cap</h3>
-                        <p class="product-card__type">Black</p>
-                        <p class="product-card__price">₦15,000</p>
-                    </div>
-                </div>
-
-                <!-- Cap 4 -->
-                <div class="product-card">
-                    <div class="product-card__media">
-                        <img src="images/product-cap-white.jpg" alt="NEGOtivity Seal Cap White">
-                        <div class="product-card__quick-add">
-                            <button class="btn btn--solid" style="font-size:1rem; padding:10px 20px;" onclick="addToCart('Seal Cap White', 15000)">Add to Bag</button>
-                        </div>
-                    </div>
-                    <div class="product-card__info">
-                        <h3 class="product-card__title">Seal Cap</h3>
-                        <p class="product-card__type">White</p>
-                        <p class="product-card__price">₦15,000</p>
+                        <p class="product-card__type">Camo — One Size</p>
+                        <p class="product-card__price">₦40,000</p>
                     </div>
                 </div>
             </div>
@@ -1247,7 +1199,7 @@
                     <div class="collection-card__overlay"></div>
                     <div class="collection-card__content">
                         <h3 class="collection-card__title">T-Shirts</h3>
-                        <a href="#" class="collection-card__link">Shop Now</a>
+                        <a href="#collections" class="collection-card__link">Shop Now</a>
                     </div>
                 </div>
 
@@ -1256,7 +1208,7 @@
                     <div class="collection-card__overlay"></div>
                     <div class="collection-card__content">
                         <h3 class="collection-card__title">Tank Tops</h3>
-                        <a href="#" class="collection-card__link">Shop Now</a>
+                        <a href="#collections" class="collection-card__link">Shop Now</a>
                     </div>
                 </div>
 
@@ -1265,7 +1217,7 @@
                     <div class="collection-card__overlay"></div>
                     <div class="collection-card__content">
                         <h3 class="collection-card__title">Face Caps</h3>
-                        <a href="#" class="collection-card__link">Shop Now</a>
+                        <a href="#caps" class="collection-card__link">Shop Now</a>
                     </div>
                 </div>
             </div>
@@ -1283,23 +1235,12 @@
                 <div class="slider-track">
                     <div class="product-card">
                         <div class="product-card__media">
-                            <img src="images/product-tshirt-black.jpg" alt="Logo T-Shirt Black">
+                            <img src="images/IMG_9780.JPG" alt="Statement Tee White">
                         </div>
                         <div class="product-card__info">
-                            <h3 class="product-card__title">Logo T-Shirt</h3>
-                            <p class="product-card__type">Black</p>
-                            <p class="product-card__price">₦25,000</p>
-                        </div>
-                    </div>
-
-                    <div class="product-card">
-                        <div class="product-card__media">
-                            <img src="images/product-cap-camo-green.jpg" alt="Camo Face Cap Olive">
-                        </div>
-                        <div class="product-card__info">
-                            <h3 class="product-card__title">Camo Face Cap</h3>
-                            <p class="product-card__type">Olive</p>
-                            <p class="product-card__price">₦15,000</p>
+                            <h3 class="product-card__title">Statement Tee</h3>
+                            <p class="product-card__type">White / Black</p>
+                            <p class="product-card__price">₦50,000</p>
                         </div>
                     </div>
 
@@ -1310,18 +1251,29 @@
                         <div class="product-card__info">
                             <h3 class="product-card__title">Essential Tank</h3>
                             <p class="product-card__type">Black</p>
-                            <p class="product-card__price">₦18,000</p>
+                            <p class="product-card__price">₦40,000</p>
                         </div>
                     </div>
 
                     <div class="product-card">
                         <div class="product-card__media">
-                            <img src="images/product-tshirt-white.jpg" alt="Logo T-Shirt White">
+                            <img src="images/product-cap-camo-green.jpg" alt="Camo Face Cap">
                         </div>
                         <div class="product-card__info">
-                            <h3 class="product-card__title">Logo T-Shirt</h3>
-                            <p class="product-card__type">White</p>
-                            <p class="product-card__price">₦25,000</p>
+                            <h3 class="product-card__title">Camo Face Cap</h3>
+                            <p class="product-card__type">Camo</p>
+                            <p class="product-card__price">₦40,000</p>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-card__media">
+                            <img src="images/IMG_2291.JPG" alt="Statement Tee Black">
+                        </div>
+                        <div class="product-card__info">
+                            <h3 class="product-card__title">Statement Tee</h3>
+                            <p class="product-card__type">Black</p>
+                            <p class="product-card__price">₦50,000</p>
                         </div>
                     </div>
                 </div>
@@ -1357,20 +1309,20 @@
                 <div class="footer-col">
                     <h4 class="footer-col__title">Shop</h4>
                     <div class="footer-col__links">
-                        <a href="#">All Products</a>
-                        <a href="#">T-Shirts</a>
-                        <a href="#">Tank Tops</a>
-                        <a href="#">Face Caps</a>
+                        <a href="#collections">All Products</a>
+                        <a href="#collections">T-Shirts</a>
+                        <a href="#collections">Tank Tops</a>
+                        <a href="#caps">Face Caps</a>
                     </div>
                 </div>
 
                 <div class="footer-col">
                     <h4 class="footer-col__title">Support</h4>
                     <div class="footer-col__links">
-                        <a href="#">Shipping Info</a>
-                        <a href="#">Returns</a>
-                        <a href="#">Size Guide</a>
-                        <a href="#">FAQ</a>
+                        <a href="https://wa.me/2349133588720?text=Hi%20NEGOtivity,%20I%20have%20a%20question%20about%20shipping." target="_blank">Shipping Info</a>
+                        <a href="https://wa.me/2349133588720?text=Hi%20NEGOtivity,%20I%20want%20to%20make%20a%20return." target="_blank">Returns</a>
+                        <a href="https://wa.me/2349133588720?text=Hi%20NEGOtivity,%20What%20sizes%20do%20you%20have%20available?" target="_blank">Size Guide</a>
+                        <a href="https://wa.me/2349133588720?text=Hi%20NEGOtivity,%20I%20have%20a%20question." target="_blank">FAQ</a>
                     </div>
                 </div>
 
@@ -1427,7 +1379,7 @@
                 <span id="cartTotal" style="font-weight:600;">₦0</span>
             </div>
             <p style="font-size:1.2rem; color:var(--color-muted); margin-bottom:20px;">Payment via bank transfer. Order details will be sent to WhatsApp.</p>
-            <a href="https://wa.me/2349133588720?text=Hi%20NEGOtivity,%20I%20want%20to%20place%20an%20order." target="_blank" class="btn btn--solid" style="width:100%;">Checkout via WhatsApp</a>
+            <a href="#" id="checkoutBtn" class="btn btn--solid" style="width:100%;">Checkout via WhatsApp</a>
         </div>
     </div>
     <div id="cartOverlay" style="position:fixed; inset:0; background:rgba(0,0,0,0.4); z-index:250; opacity:0; pointer-events:none; transition:opacity 0.3s ease;" onclick="toggleCart()"></div>
@@ -1522,6 +1474,23 @@
         document.querySelector('.header-tool-btn[aria-label="Cart"]').addEventListener('click', (e) => {
             e.preventDefault();
             toggleCart();
+        });
+
+        // Dynamic WhatsApp checkout
+        document.getElementById('checkoutBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            if (cart.length === 0) {
+                alert('Your bag is empty!');
+                return;
+            }
+            let msg = 'Hi NEGOtivity, I want to place an order:%0A%0A';
+            let total = 0;
+            cart.forEach(item => {
+                msg += '- ' + item.name + ' x' + item.qty + ' = ₦' + (item.price * item.qty).toLocaleString() + '%0A';
+                total += item.price * item.qty;
+            });
+            msg += '%0ATotal: ₦' + total.toLocaleString() + '%0A%0APlease send me payment details.';
+            window.open('https://wa.me/2349133588720?text=' + msg, '_blank');
         });
 
         // Scroll animations
